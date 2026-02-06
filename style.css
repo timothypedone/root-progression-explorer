@@ -1,0 +1,81 @@
+body { 
+    font-family: 'Alice'; 
+    padding: 2rem; 
+    background: #1a1a1a; 
+    color: white; 
+}
+
+.container { 
+    max-width: 1000px; 
+    margin: 0 auto; 
+}
+
+h1 { 
+    font-size: 2rem; 
+    margin-bottom: 1.5rem; 
+}
+
+.button-grid { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    margin-bottom: 2rem; 
+}
+
+button { 
+    padding: 10px 25px; 
+    border: 1px solid #444; 
+    background: #2a2a2a; 
+    color: #ccc; 
+    cursor: pointer;
+    border-radius: 6px; 
+    font-size: 0.95rem; 
+    transition: 0.2s; 
+    font-family: inherit;
+}
+
+button:hover { 
+    background: #333; 
+    color: white; 
+}
+
+button.active { 
+    background: #333; 
+    border-color: #666; 
+    color: white; 
+}
+
+#display-area { 
+    background: #000; 
+    padding: 2.5rem; 
+    border-radius: 12px;
+    font-family: 'Alice', monospace; 
+    min-height: 250px;
+    border: 1px solid #333;
+}
+
+.group-row { 
+    padding: 12px 0; 
+    font-size: 1.6rem; 
+    letter-spacing: 2px; 
+    color: #fff; 
+    line-height: 2;
+}
+
+.sharp-name { 
+    color: #fff; 
+    text-shadow: 1px 1px 2px rgba(0, 150, 255, 0.4); 
+}
+
+.slash { 
+    color: #888; 
+    margin: 0 1px; 
+}
+
+.sharp-name { 
+    color: #999; 
+}
+
+.flat-name { 
+    color: #999; 
+}
